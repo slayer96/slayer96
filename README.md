@@ -1,5 +1,5 @@
 <h1 align="left">Hi 👋, I'm Mike</h1> 
-<h3 align="left">Python Engineer from Lviv, Ukraine 🇺🇦 with 8+ years of experience in backend development, data processing, and some frontend with VueJS. Passionate about Data Science, AI, and Blockchain technologies.</h3>
+<h3 align="left">Senior Software Engineer from Lviv, Ukraine 🇺🇦 with nearly 10 years of experience in backend development, data processing, and some frontend with VueJS. Passionate about Data Science, AI, and Blockchain technologies.</h3>
 
 ## 🌟 About Me:
 
