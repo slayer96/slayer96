@@ -5,7 +5,7 @@
 
 - 🌱 Learning **Data Science**, **ML**, and **Blockchain**
 - 📫 Reach me: [myhailo.mykytyn.96@gmail.com](mailto:myhailo.mykytyn.96@gmail.com)
-- 📄 [View My CV](http://surl.li/qowlhl)
+- 📄 [View My CV](https://app.notion.com/p/Mykhailo-Mykytyn-e24031543fba4a018861850b00cce831)
 
 ## 🌐 Connect with Me
 
