@@ -32,7 +32,6 @@
 ### Frontend
 
 ![TypeScript](https://img.shields.io/badge/-TypeScript-007ACC?style=for-the-badge&labelColor=black&logo=typescript&logoColor=007ACC)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&labelColor=black&logo=javascript&logoColor=F7DF1E)
 ![Vue.js](https://img.shields.io/badge/-Vue.js-4FC08D?style=for-the-badge&labelColor=black&logo=vue.js&logoColor=4FC08D)
 ![Vuetify](https://img.shields.io/badge/-Vuetify-1867C0?style=for-the-badge&labelColor=black&logo=vuetify&logoColor=1867C0)
 
