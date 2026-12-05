@@ -1,9 +1,10 @@
 <h1 align="left">Hi 👋, I'm Mike</h1> 
-<h3 align="left">Senior Software Engineer from Lviv, Ukraine 🇺🇦 with nearly 10 years of experience in backend development, data processing, and some frontend with VueJS. Passionate about Data Science, AI, and Blockchain technologies.</h3>
+<h3 align="left">Senior Software Engineer from Lviv, Ukraine 🇺🇦 with 10+ years of experience in backend development, data processing, and some frontend with VueJS. Passionate about Data Science, AI, and Blockchain technologies.</h3>
 
 ## 🌟 About Me:
 
-- 🌱 Learning **Data Science**, **ML**, and **Blockchain**
+- 🛠 Building cloud infrastructure, automation, and backend systems with Python, AWS, and Terraform
+- 🧠 MSc in Data Science; hands-on experience in ML/signal processing and multi-chain backend systems
 - 📫 Reach me: [myhailo.mykytyn.96@gmail.com](mailto:myhailo.mykytyn.96@gmail.com)
 - 📄 [View My CV](https://app.notion.com/p/Mykhailo-Mykytyn-e24031543fba4a018861850b00cce831)
 
