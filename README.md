@@ -1,10 +1,11 @@
 <h1 align="left">Hi 👋, I'm Mike</h1> 
-<h3 align="left">Senior Software Engineer from Lviv, Ukraine 🇺🇦 with 10+ years of experience in backend development, data processing, and some frontend with VueJS. Passionate about Data Science, AI, and Blockchain technologies.</h3>
+<h3 align="left">Senior Software Engineer from Lviv, Ukraine 🇺🇦 — backend, cloud & data systems.</h3>
 
-## 🌟 About Me:
+## 🌟 About Me
 
 - 🛠 Building cloud infrastructure, automation, and backend systems with Python, AWS, and Terraform
 - 🧠 MSc in Data Science; hands-on experience in ML/signal processing and multi-chain backend systems
+- ⚡ Using AI coding agents in daily engineering workflows
 - 📫 Reach me: [myhailo.mykytyn.96@gmail.com](mailto:myhailo.mykytyn.96@gmail.com)
 - 📄 [View My CV](https://app.notion.com/p/Mykhailo-Mykytyn-e24031543fba4a018861850b00cce831)
 
@@ -13,8 +14,6 @@
 <p align="left"> 
     <a href="https://linkedin.com/in/mykhailo-mykytyn" target="_blank"> <img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"> </a> 
     <a href="https://kaggle.com/mykytyn" target="_blank"> <img src="https://img.shields.io/badge/-Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"> </a> 
-    <a href="https://fb.com/mykytyn.myhailo" target="_blank"> <img src="https://img.shields.io/badge/-Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"> </a> 
-    <a href="https://github.com/slayer96" target="_blank"> <img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"> </a>
     <a href="https://upwork.com/freelancers/~016ba7e8e64437ad85" target="_blank"> <img src="https://img.shields.io/badge/-Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork"> </a> 
     <a href="https://leetcode.com/u/mike_m" target="_blank"> <img src="https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=white" alt="LeetCode"></a>
     <a href="https://www.codewars.com/users/slayer96" target="_blank"><img src="https://img.shields.io/badge/-Codewars-B1361E?style=for-the-badge&logo=codewars&logoColor=white" alt="Codewars"></a>
